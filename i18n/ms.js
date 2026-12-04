@@ -668,7 +668,6 @@ export default {
  "Building good habits through tiny changes.": "Mengubahsuai kebiasaan baik melalui perubahan kecil.",
  "Built-in photos from Unsplash (Unsplash License); anime images provided by KnowBack.": "Gambar yang terbina dari Unsplash ( lesen Unsplash); imej anime disediakan oleh KnowBack.",
  "By default only this card’s own content is used. Expand sends the card’s title, explanation and example to your model to add prerequisites, sub-concepts, misconceptions and applications; this uses model credit.": "Secara lalai hanya kandungan karta ini yang digunakan. Ekspanakan menghantar tajuk, penjelasan dan contoh kepada model anda untuk menambah prasyarat, konsep anak, keyakinan palsu dan aplikasi; ini menggunakan kredit model.",
- "By registering you understand that administrators can see your username, country or region, partially hidden email and phone, and registration and last sign-in times. Your birthday is used only for the server’s 18+ check and is not stored; under-18 accounts cannot finish registering, and the same account cannot resubmit a birthday. The birthday is self-reported, not identity verification.": "Dengan mendaftar anda menyadari bahawa pengurus boleh melihat nama pengguna anda, negara atau wilayah, email dan telefon yang sepenuhnya tersembunyi, dan masa pendaftaran dan pendaftaran terakhir. Tarikh lahir digunakan hanya untuk pemeriksaan 18+ pelayan dan tidak disimpan; akaun di bawah 18 tidak boleh menyelesaikan pendaftaran, dan akaun yang sama tidak boleh menghantar semula tarikh lahir. Tarikh lahir diisytiharkan oleh anda, bukan pengesahan identiti.",
  "Can you give an everyday example of {name}?": "Boleh anda berikan contoh harian tentang {name}?",
  "Canada": "Kanada",
  "Cancel": "Batal",
@@ -1434,7 +1433,6 @@ export default {
  "The classic for building vocabulary through roots and affixes.": "Buku klasik untuk membina vocabulori melalui akar dan penambahan.",
  "The cloud backup failed validation. No local records were replaced.": "Pengawalan data di atas tidak disahkan. Tiada rakaman tempatan digantikan.",
  "The cloud backup’s {part} failed validation. No local records were replaced.": "Rakaman {part} di atas tidak disahkan. Tiada rakaman tempatan digantikan.",
- "The code email could not be sent. Try again later, or sign in with your phone number.": "Email kod tidak dapat dikirimkan. Cuba semula selepas beberapa minit, atau log masuk dengan nombor telefon anda.",
  "The code is wrong or expired. Try again.": "Kod salah atau telah berakhir. Cuba semula.",
  "The data exceeds what this browser can store (about 5 million characters). Nothing was changed.": "Data melebihi yang boleh disimpan oleh pelayar ini (kira-kira 5 juta aksara). Tiada perubahan dilakukan.",
  "The dietary guidelines published by the US Departments of Agriculture and Health.": "Pedaran diet diterbitkan oleh Jabatan Pertanian dan Kesihatan Amerika Syarikat.",
@@ -1475,7 +1473,6 @@ export default {
  "The square needs the account service, which is not available here.": "Kuasa perlu perkhidmatan akaun, yang tidak tersedia di sini.",
  "The STAR method": "Metode STAR",
  "The text is empty or too long.": "Teks kosong atau terlalu panjang.",
- "The text message could not be sent: this number may not be on the test list, or the SMS service is unavailable. You can sign in with email instead.": "Pesan teks tidak dapat dikirim: nombor ini mungkin tidak dalam senarai ujian, atau perkhidmatan SMS tidak berfungsi. Anda boleh log masuk dengan email.",
  "The title was not saved. Reload and try again.": "J judul tidak disimpan. Muat ulang dan cuba semula.",
  "The WHO on how much activity each age group needs per week.": "WHO tentang bilangan aktiviti yang diperlukan setiap kumpulan umur seminggu.",
  "These are your learning modules. Each one, such as coding or English, keeps its own questions and reviews.": "Ini modul pembelajaran anda. Setiap modul, seperti pengaturcaraan atau bahasa Inggeris, menyimpan soalan dan ulang kaji tersendiri.",
@@ -1652,5 +1649,13 @@ export default {
  "Your starting level": "Tahap semasa anda",
  "Your streak starts today 🔥": "Ulang kaji anda bermula hari ini 🔥",
  "Your understanding": "Pemahaman anda",
- "Zhipu AI": "Zhipu AI"
+ "Zhipu AI": "Zhipu AI",
+ "Administrators can see only your username, country or region, partly hidden email (like xu***@gmail.com), and registration and last sign-in times; never your full email, birthday or learning records.": "Pentadbir hanya boleh melihat nama pengguna, negara atau wilayah, e-mel yang sebahagiannya disembunyikan (contoh xu***@gmail.com), serta masa pendaftaran dan log masuk terakhir anda; mereka tidak boleh melihat e-mel penuh, tarikh lahir atau rekod pembelajaran anda.",
+ "Administrators can see only your username, country or region, partly hidden email and phone (like xu***@gmail.com), and registration and last sign-in times; never your full email or phone, birthday or learning records.": "Pentadbir hanya boleh melihat nama pengguna, negara atau wilayah, e-mel dan nombor telefon yang sebahagiannya disembunyikan (contoh xu***@gmail.com), serta masa pendaftaran dan log masuk terakhir anda; mereka tidak boleh melihat e-mel atau telefon penuh, tarikh lahir atau rekod pembelajaran anda.",
+ "By registering you accept the privacy note": "Dengan mendaftar, anda menerima nota privasi",
+ "Enter your details; the code is sent to your email. * is required.": "Isikan butiran anda; kod akan dihantar ke e-mel anda. * wajib diisi.",
+ "The code could not be sent right now. Try again later.": "Kod tidak dapat dihantar sekarang. Cuba lagi sebentar lagi.",
+ "This email is not registered yet.": "E-mel ini belum didaftarkan.",
+ "Use the email you registered with to receive a code.": "Gunakan e-mel yang anda daftarkan untuk menerima kod.",
+ "Your birthday is used only for the server’s 18+ check and is not stored; it is self-reported, not identity verification. Under-18 accounts cannot finish registering, and the same account cannot resubmit a birthday.": "Tarikh lahir anda hanya digunakan untuk semakan umur 18+ oleh pelayan dan tidak disimpan; ia diisi sendiri, bukan pengesahan identiti. Akaun bawah 18 tahun tidak dapat melengkapkan pendaftaran, dan akaun yang sama tidak boleh menghantar tarikh lahir semula."
 };

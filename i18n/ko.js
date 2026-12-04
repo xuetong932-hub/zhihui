@@ -668,7 +668,6 @@ export default {
  "Building good habits through tiny changes.": "작은 변화를 통해 좋은 습관을 형성하기.",
  "Built-in photos from Unsplash (Unsplash License); anime images provided by KnowBack.": "**Unsplash(의 Unsplash 라이선스)에서 제공된 내장 사진; 애니메이션 이미지는 KnowBack에서 제공합니다**",
  "By default only this card’s own content is used. Expand sends the card’s title, explanation and example to your model to add prerequisites, sub-concepts, misconceptions and applications; this uses model credit.": "기본적으로는 이 카드 자체의 내용만 사용됩니다. 확장하면 카드의 제목, 설명, 예제를 모델로 보내서 선행 지식, 하위 개념, 오해 사항 및 응용을 추가할 수 있으며, 이는 모델 크레딧을 사용합니다.",
- "By registering you understand that administrators can see your username, country or region, partially hidden email and phone, and registration and last sign-in times. Your birthday is used only for the server’s 18+ check and is not stored; under-18 accounts cannot finish registering, and the same account cannot resubmit a birthday. The birthday is self-reported, not identity verification.": "가입하시면 관리자가 당신의 사용자 이름, 국가 또는 지역, 일부 숨겨진 이메일 및 전화번호, 가입 및 마지막 로그인 시간을 볼 수 있다는 것을 이해합니다. 생일은 서버의 18세 확인에만 사용되며 저장되지 않습니다; 18세 미만 계정은 가입을 완료할 수 없으며 동일한 계정은 다시 생일을 제출할 수 없습니다. 생일은 당신이 직접 기입하며 신분증 확인이 아닙니다.",
  "Can you give an everyday example of {name}?": "{name}의 일상 속 예를 들어 줄 수 있나요?",
  "Canada": "캐나다",
  "Cancel": "취소",
@@ -1434,7 +1433,6 @@ export default {
  "The classic for building vocabulary through roots and affixes.": "어근과 접두사를 통해 어휘력을 키우는 클래식 서적",
  "The cloud backup failed validation. No local records were replaced.": "클라우드 백업이 검증에 실패했습니다. 로컬 기록이 아무것도 대체되지 않았습니다",
  "The cloud backup’s {part} failed validation. No local records were replaced.": "클라우드 백업의 {part}이 검증에 실패했습니다. 로컬 기록이 아무것도 대체되지 않았습니다",
- "The code email could not be sent. Try again later, or sign in with your phone number.": "인증 코드 이메일을 보낼 수 없었습니다. 나중에 다시 시도하거나 전화번호로 로그인하세요",
  "The code is wrong or expired. Try again.": "인증 코드가 잘못되었거나 만료되었습니다. 다시 시도하세요",
  "The data exceeds what this browser can store (about 5 million characters). Nothing was changed.": "데이터가 이 브라우저가 저장할 수 있는 크기를 초과합니다（약 500만 문자）. 아무것도 변경되지 않았습니다",
  "The dietary guidelines published by the US Departments of Agriculture and Health.": "미국 농무부와 보건부가 발간한 식단 지침.",
@@ -1475,7 +1473,6 @@ export default {
  "The square needs the account service, which is not available here.": "플랫폼은 계정 서비스가 필요하지만, 현재 사용할 수 없습니다.",
  "The STAR method": "STAR 방법",
  "The text is empty or too long.": "내용이 비어 있거나 너무 길습니다.",
- "The text message could not be sent: this number may not be on the test list, or the SMS service is unavailable. You can sign in with email instead.": "문자 메시지를 보낼 수 없었습니다: 이 번호는 테스트 목록에 있지 않을 수 있거나 SMS 서비스가 사용할 수 없습니다. 대신 이메일로 로그인할 수 있습니다.",
  "The title was not saved. Reload and try again.": "제목이 저장되지 않았습니다. 새로 고침 후 다시 시도하세요.",
  "The WHO on how much activity each age group needs per week.": "WHO: 각 연령대별 주당 필요한 운동량.",
  "These are your learning modules. Each one, such as coding or English, keeps its own questions and reviews.": "여기는 당신의 학습 모듈입니다. 코딩이나 영어와 같은 각 모듈은 자신만의 질문과 복습을 유지합니다.",
@@ -1652,5 +1649,13 @@ export default {
  "Your starting level": "당신의 시작 레벨",
  "Your streak starts today 🔥": "당신의 스크림은 오늘부터 🔥",
  "Your understanding": "당신의 이해",
- "Zhipu AI": "지푸 AI"
+ "Zhipu AI": "지푸 AI",
+ "Administrators can see only your username, country or region, partly hidden email (like xu***@gmail.com), and registration and last sign-in times; never your full email, birthday or learning records.": "관리자는 사용자 이름, 국가 또는 지역, 일부 가려진 이메일(예: xu***@gmail.com), 가입 시각과 최근 로그인 시각만 볼 수 있으며, 전체 이메일, 생일, 학습 기록은 볼 수 없습니다.",
+ "Administrators can see only your username, country or region, partly hidden email and phone (like xu***@gmail.com), and registration and last sign-in times; never your full email or phone, birthday or learning records.": "관리자는 사용자 이름, 국가 또는 지역, 일부 가려진 이메일과 전화번호(예: xu***@gmail.com), 가입 시각과 최근 로그인 시각만 볼 수 있으며, 전체 이메일이나 전화번호, 생일, 학습 기록은 볼 수 없습니다.",
+ "By registering you accept the privacy note": "가입하면 개인정보 안내에 동의하는 것으로 간주됩니다",
+ "Enter your details; the code is sent to your email. * is required.": "기본 정보를 입력하세요. 인증 코드는 이메일로 보내 드립니다. * 는 필수입니다.",
+ "The code could not be sent right now. Try again later.": "지금은 인증 코드를 보낼 수 없습니다. 잠시 후 다시 시도해 주세요.",
+ "This email is not registered yet.": "아직 가입되지 않은 이메일입니다.",
+ "Use the email you registered with to receive a code.": "가입할 때 사용한 이메일로 인증 코드를 받으세요.",
+ "Your birthday is used only for the server’s 18+ check and is not stored; it is self-reported, not identity verification. Under-18 accounts cannot finish registering, and the same account cannot resubmit a birthday.": "생일은 서버에서 만 18세 이상인지 확인하는 데만 쓰이며 저장되지 않습니다. 직접 입력한 정보이며 본인 인증이 아닙니다. 만 18세 미만은 가입을 마칠 수 없고, 같은 계정으로 생일을 다시 제출할 수 없습니다."
 };

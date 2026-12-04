@@ -668,7 +668,6 @@ export default {
  "Building good habits through tiny changes.": "Durch kleine Änderungen gute Gewohnheiten aufbauen.",
  "Built-in photos from Unsplash (Unsplash License); anime images provided by KnowBack.": "Integrierte Fotos von Unsplash (Unsplash Lizenz); Anime-Bilder werden von KnowBack bereitgestellt.",
  "By default only this card’s own content is used. Expand sends the card’s title, explanation and example to your model to add prerequisites, sub-concepts, misconceptions and applications; this uses model credit.": "Standardmäßig werden nur die Inhalte dieser Karte verwendet. Ausweiten sendet den Kartentitel, Erklärung und Beispiel an Ihr Modell, um Voraussetzungen, Unterkonzepte, Missverständnisse und Anwendungen hinzuzufügen; dies verwendet Modellkredit.",
- "By registering you understand that administrators can see your username, country or region, partially hidden email and phone, and registration and last sign-in times. Your birthday is used only for the server’s 18+ check and is not stored; under-18 accounts cannot finish registering, and the same account cannot resubmit a birthday. The birthday is self-reported, not identity verification.": "Durch Registrierung bestätigen Sie, dass Administratoren Ihren Benutzernamen, Land oder Region, teilweise verborgenen E-Mail- und Telefonnummer sowie Registrierungs- und letzten Login-Zeiten sehen können. Ihr Geburtsdatum wird nur für die Serverprüfung der Volljährigkeit verwendet und nicht gespeichert; Konten unter 18 Jahren können die Registrierung nicht abschließen, und dasselbe Konto kann das Geburtsdatum nicht erneut eingeben. Das Geburtsdatum wird selbst angegeben, ist keine Identitätsprüfung.",
  "Can you give an everyday example of {name}?": "Können Sie ein alltägliches Beispiel für {name} nennen?",
  "Canada": "Kanada",
  "Cancel": "Abbrechen",
@@ -1434,7 +1433,6 @@ export default {
  "The classic for building vocabulary through roots and affixes.": "Klassiker zum Aufbau des Wortschatzes durch Wurzel- und Affixsysteme.",
  "The cloud backup failed validation. No local records were replaced.": "Die Cloud-Backup hat die Validierung nicht bestanden. Keine lokalen Einträge wurden ersetzt.",
  "The cloud backup’s {part} failed validation. No local records were replaced.": "Der {part} der Cloud-Backup hat die Validierung nicht bestanden. Keine lokalen Einträge wurden ersetzt.",
- "The code email could not be sent. Try again later, or sign in with your phone number.": "Die Code-E-Mail konnte nicht gesendet werden. Versuchen Sie es später erneut oder melden Sie sich mit Ihrer Telefonnummer an.",
  "The code is wrong or expired. Try again.": "Der Code ist falsch oder abgelaufen. Versuchen Sie es erneut.",
  "The data exceeds what this browser can store (about 5 million characters). Nothing was changed.": "Die Daten überschreiten, was dieser Browser speichern kann (ca. 5 Millionen Zeichen). Nichts wurde geändert.",
  "The dietary guidelines published by the US Departments of Agriculture and Health.": "Die Ernährungsrichtlinien, die von den US-Departments für Landwirtschaft und Gesundheit veröffentlicht wurden.",
@@ -1475,7 +1473,6 @@ export default {
  "The square needs the account service, which is not available here.": "Die Quadrate benötigen den Kontodienst, der hier nicht verfügbar ist.",
  "The STAR method": "Die STAR-Methode",
  "The text is empty or too long.": "Der Text ist leer oder zu lang.",
- "The text message could not be sent: this number may not be on the test list, or the SMS service is unavailable. You can sign in with email instead.": "Die Textnachricht konnte nicht gesendet werden: Diese Nummer ist möglicherweise nicht in der Testliste oder der SMS-Dienst ist nicht verfügbar. Sie können stattdessen mit E-Mail anmelden.",
  "The title was not saved. Reload and try again.": "Der Titel wurde nicht gespeichert. Laden Sie neu und versuchen Sie es erneut.",
  "The WHO on how much activity each age group needs per week.": "Die WHO zu wie viel Aktivität jede Altersgruppe pro Woche benötigt.",
  "These are your learning modules. Each one, such as coding or English, keeps its own questions and reviews.": "Das sind Ihre Lernmodule. Jedes Modul, etwa Programmieren oder Englisch, hat eigene Fragen und Wiederholungen.",
@@ -1652,5 +1649,13 @@ export default {
  "Your starting level": "Ihr aktuelles Niveau",
  "Your streak starts today 🔥": "Ihre Wiederholungsstreak beginnt heute 🔥",
  "Your understanding": "De Verständnis",
- "Zhipu AI": "Zhipu AI"
+ "Zhipu AI": "Zhipu AI",
+ "Administrators can see only your username, country or region, partly hidden email (like xu***@gmail.com), and registration and last sign-in times; never your full email, birthday or learning records.": "Administratoren sehen nur deinen Benutzernamen, dein Land oder deine Region, deine teilweise verborgene E-Mail-Adresse (etwa xu***@gmail.com) sowie Registrierungs- und letzte Anmeldezeit; nie deine vollständige E-Mail-Adresse, dein Geburtsdatum oder deine Lerndaten.",
+ "Administrators can see only your username, country or region, partly hidden email and phone (like xu***@gmail.com), and registration and last sign-in times; never your full email or phone, birthday or learning records.": "Administratoren sehen nur deinen Benutzernamen, dein Land oder deine Region, deine teilweise verborgene E-Mail-Adresse und Telefonnummer (etwa xu***@gmail.com) sowie Registrierungs- und letzte Anmeldezeit; nie deine vollständige E-Mail-Adresse oder Telefonnummer, dein Geburtsdatum oder deine Lerndaten.",
+ "By registering you accept the privacy note": "Mit der Registrierung akzeptierst du den Datenschutzhinweis",
+ "Enter your details; the code is sent to your email. * is required.": "Gib deine Daten ein; der Code wird an deine E-Mail-Adresse gesendet. * ist Pflicht.",
+ "The code could not be sent right now. Try again later.": "Der Code konnte gerade nicht gesendet werden. Versuche es später erneut.",
+ "This email is not registered yet.": "Diese E-Mail-Adresse ist noch nicht registriert.",
+ "Use the email you registered with to receive a code.": "Verwende die E-Mail-Adresse deiner Registrierung, um einen Code zu erhalten.",
+ "Your birthday is used only for the server’s 18+ check and is not stored; it is self-reported, not identity verification. Under-18 accounts cannot finish registering, and the same account cannot resubmit a birthday.": "Dein Geburtsdatum wird nur für die 18+-Prüfung des Servers verwendet und nicht gespeichert; es ist eine eigene Angabe, keine Identitätsprüfung. Konten unter 18 Jahren können die Registrierung nicht abschließen, und dasselbe Konto kann kein Geburtsdatum erneut senden."
 };

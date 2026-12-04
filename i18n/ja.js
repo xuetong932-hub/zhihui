@@ -668,7 +668,6 @@ export default {
  "Building good habits through tiny changes.": "小さな変化を通じて良い習慣を築く。",
  "Built-in photos from Unsplash (Unsplash License); anime images provided by KnowBack.": "Unsplash（Unsplash License）からの組み込み写真；アニメ画像はKnowBackが提供しています",
  "By default only this card’s own content is used. Expand sends the card’s title, explanation and example to your model to add prerequisites, sub-concepts, misconceptions and applications; this uses model credit.": "デフォルトではこのカードの独自コンテンツのみを使用します。展開すると、カードのタイトル、説明、例をモデルに送信して、前提知識、サブコンセプト、誤解、応用を追加します；これにはモデルクレジットが使用されます",
- "By registering you understand that administrators can see your username, country or region, partially hidden email and phone, and registration and last sign-in times. Your birthday is used only for the server’s 18+ check and is not stored; under-18 accounts cannot finish registering, and the same account cannot resubmit a birthday. The birthday is self-reported, not identity verification.": "登録する際は、管理者があなたのユーザー名、国または地域、一部隠されたメールアドレスと電話番号、登録時刻と最後にサインインした時刻を確認できることを理解します。誕生日はサーバーによる 18歳以上のチェックのためにのみ使用され、保存されません；18歳未満のアカウントは登録を完了できず、同じアカウントは誕生日を再提出できません。誕生日は自己報告であり、身分証明書の検証ではありません。",
  "Can you give an everyday example of {name}?": "{name}の身近な例を挙げてもらえますか？",
  "Canada": "カナダ",
  "Cancel": "キャンセル",
@@ -1434,7 +1433,6 @@ export default {
  "The classic for building vocabulary through roots and affixes.": "語源と接辞を使って語彙を構築するための古典書。",
  "The cloud backup failed validation. No local records were replaced.": "クラウドバックアップの内容が検証に失敗しました。ローカル記録は何も置き換えられませんでした",
  "The cloud backup’s {part} failed validation. No local records were replaced.": "クラウドバックアップの{part}が検証に失敗しました。ローカル記録は何も置き換えられませんでした",
- "The code email could not be sent. Try again later, or sign in with your phone number.": "コードメールを送信できませんでした。後で再度試すか、電話番号でサインインしてください",
  "The code is wrong or expired. Try again.": "コードが間違っているか期限切れです。再度試してください",
  "The data exceeds what this browser can store (about 5 million characters). Nothing was changed.": "データはこのブラウザが保存できる範囲を超えています（約 500 万文字）。変更は何も行われませんでした",
  "The dietary guidelines published by the US Departments of Agriculture and Health.": "アメリカ農務省と保健省が発行する栄養指針。",
@@ -1475,7 +1473,6 @@ export default {
  "The square needs the account service, which is not available here.": "広場にはアカウントサービスが必要ですが、現在は利用できません。",
  "The STAR method": "STAR 法則",
  "The text is empty or too long.": "テキストが空または長すぎます。",
- "The text message could not be sent: this number may not be on the test list, or the SMS service is unavailable. You can sign in with email instead.": "テキストメッセージが送信できませんでした：この番号はテストリストにない可能性があります、またはSMSサービスが利用できません。代わりにメールでサインインできます。",
  "The title was not saved. Reload and try again.": "タイトルが保存されませんでした。リロードして再度試してください。",
  "The WHO on how much activity each age group needs per week.": "世界保健機関：各年齢層が週に必要な活動量。",
  "These are your learning modules. Each one, such as coding or English, keeps its own questions and reviews.": "これらはあなたの学習モジュールです。コーディングや英語など、それぞれが独自の質問とレビューを保持しています。",
@@ -1652,5 +1649,13 @@ export default {
  "Your starting level": "あなたの現在のレベル",
  "Your streak starts today 🔥": "今日からストリームが始まります 🔥",
  "Your understanding": "あなたの理解",
- "Zhipu AI": "Zhipu AI"
+ "Zhipu AI": "Zhipu AI",
+ "Administrators can see only your username, country or region, partly hidden email (like xu***@gmail.com), and registration and last sign-in times; never your full email, birthday or learning records.": "管理者が見られるのは、ユーザー名、国または地域、一部を伏せたメールアドレス（例：xu***@gmail.com）、登録日時と最終ログイン日時だけです。完全なメールアドレス、誕生日、学習記録は見られません。",
+ "Administrators can see only your username, country or region, partly hidden email and phone (like xu***@gmail.com), and registration and last sign-in times; never your full email or phone, birthday or learning records.": "管理者が見られるのは、ユーザー名、国または地域、一部を伏せたメールアドレスと電話番号（例：xu***@gmail.com）、登録日時と最終ログイン日時だけです。完全なメールアドレスや電話番号、誕生日、学習記録は見られません。",
+ "By registering you accept the privacy note": "登録するとプライバシーに関する説明に同意したことになります",
+ "Enter your details; the code is sent to your email. * is required.": "基本情報を入力してください。確認コードはメールに届きます。* は必須です。",
+ "The code could not be sent right now. Try again later.": "今は確認コードを送れません。しばらくしてからもう一度お試しください。",
+ "This email is not registered yet.": "このメールアドレスはまだ登録されていません。",
+ "Use the email you registered with to receive a code.": "登録したメールアドレスで確認コードを受け取ります。",
+ "Your birthday is used only for the server’s 18+ check and is not stored; it is self-reported, not identity verification. Under-18 accounts cannot finish registering, and the same account cannot resubmit a birthday.": "誕生日はサーバーで 18 歳以上かを確認するためだけに使い、保存しません。自己申告であり、本人確認ではありません。18 歳未満は登録を完了できず、同じアカウントで誕生日を再提出することはできません。"
 };

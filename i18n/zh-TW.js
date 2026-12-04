@@ -668,7 +668,6 @@ export default {
  "Building good habits through tiny changes.": "用微小的改變建立好習慣。",
  "Built-in photos from Unsplash (Unsplash License); anime images provided by KnowBack.": "內置照片來自 Unsplash（Unsplash License）；動漫圖片由知回提供。",
  "By default only this card’s own content is used. Expand sends the card’s title, explanation and example to your model to add prerequisites, sub-concepts, misconceptions and applications; this uses model credit.": "預設只使用這張卡片已有的內容，不調用模型。“用模型展開”會把這張卡片的標題、解釋和例子發給已配置的模型，補充前置知識、子概念、常見誤區和延伸應用，會產生費用。",
- "By registering you understand that administrators can see your username, country or region, partially hidden email and phone, and registration and last sign-in times. Your birthday is used only for the server’s 18+ check and is not stored; under-18 accounts cannot finish registering, and the same account cannot resubmit a birthday. The birthday is self-reported, not identity verification.": "註冊即表示你了解：管理員可以查看你的使用者名、國家或地區、部分隱藏的郵箱和手機號碼、註冊時間與最近登入時間。生日只用於服務端判斷是否年滿 18 歲，不會保存；未滿 18 歲無法完成註冊，同一帳號不能重新提交生日。生日由你自行填寫，不是身份驗證。",
  "Can you give an everyday example of {name}?": "能舉一個{name}在生活中的例子嗎？",
  "Canada": "加拿大",
  "Cancel": "取消",
@@ -1434,7 +1433,6 @@ export default {
  "The classic for building vocabulary through roots and affixes.": "用詞根詞缀系統擴充詞匯的經典書。",
  "The cloud backup failed validation. No local records were replaced.": "雲端備份內容未通過校驗，未替換任何本機記錄。",
  "The cloud backup’s {part} failed validation. No local records were replaced.": "雲端備份中的{part}未通過校驗，未替換任何本機記錄。",
- "The code email could not be sent. Try again later, or sign in with your phone number.": "驗證碼郵件發送失敗，請稍後重試，或改用手機號碼登入。",
  "The code is wrong or expired. Try again.": "驗證碼錯誤或已過期，請重試。",
  "The data exceeds what this browser can store (about 5 million characters). Nothing was changed.": "資料超過本瀏覽器可保存的大小（約 500 萬字符），未做任何更改。",
  "The dietary guidelines published by the US Departments of Agriculture and Health.": "美國農業部和衛生部發布的膳食指南。",
@@ -1475,7 +1473,6 @@ export default {
  "The square needs the account service, which is not available here.": "廣場需要連接帳號服務，當前不可用。",
  "The STAR method": "STAR 法則",
  "The text is empty or too long.": "內容為空或太長。",
- "The text message could not be sent: this number may not be on the test list, or the SMS service is unavailable. You can sign in with email instead.": "短信發送失敗：該號碼可能不在測試名單內，或短信服務暫時不可用。可以改用郵箱登入。",
  "The title was not saved. Reload and try again.": "標題未保存，請刷新後重試。",
  "The WHO on how much activity each age group needs per week.": "世界衛生組織：各年龄段每週該運動多少。",
  "These are your learning modules. Each one, such as coding or English, keeps its own questions and reviews.": "這裡是你的學習模塊。編程、英語等各自獨立記錄，按模塊提問和複習。",
@@ -1652,5 +1649,13 @@ export default {
  "Your starting level": "當前基礎",
  "Your streak starts today 🔥": "今天開始連續複習 🔥",
  "Your understanding": "你的理解",
- "Zhipu AI": "智譜 AI"
+ "Zhipu AI": "智譜 AI",
+ "Administrators can see only your username, country or region, partly hidden email (like xu***@gmail.com), and registration and last sign-in times; never your full email, birthday or learning records.": "管理員只能看到你的使用者名稱、國家或地區、部分隱藏的電子郵件（如 xu***@gmail.com），以及註冊和最近登入時間；看不到完整的電子郵件、生日和學習記錄。",
+ "Administrators can see only your username, country or region, partly hidden email and phone (like xu***@gmail.com), and registration and last sign-in times; never your full email or phone, birthday or learning records.": "管理員只能看到你的使用者名稱、國家或地區、部分隱藏的電子郵件和手機號碼（如 xu***@gmail.com），以及註冊和最近登入時間；看不到完整的電子郵件、手機號碼、生日和學習記錄。",
+ "By registering you accept the privacy note": "註冊即表示你已了解隱私說明",
+ "Enter your details; the code is sent to your email. * is required.": "填寫基本資料，驗證碼會寄到你的電子郵件。帶 * 為必填。",
+ "The code could not be sent right now. Try again later.": "驗證碼暫時發不出去，請稍後再試。",
+ "This email is not registered yet.": "這個電子郵件還沒有註冊。",
+ "Use the email you registered with to receive a code.": "使用註冊時的電子郵件接收驗證碼。",
+ "Your birthday is used only for the server’s 18+ check and is not stored; it is self-reported, not identity verification. Under-18 accounts cannot finish registering, and the same account cannot resubmit a birthday.": "生日只用於伺服器確認年滿 18 歲，不會保存；它由你自行填寫，不是身分驗證。未滿 18 歲無法完成註冊，同一帳號不能重新提交生日。"
 };
