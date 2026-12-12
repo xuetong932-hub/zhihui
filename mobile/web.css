@@ -11,7 +11,7 @@
     --hairline:rgba(31,27,22,.14);--hairline-soft:rgba(31,27,22,.08);--line:rgba(31,27,22,.14);--divider:rgba(31,27,22,.14);
     --canvas:#f7f3ec;--surface:#efeae2;--surface-soft:#f7f3ec;
     --accent:#216e39;
-    --font-display:"Songti SC","STSong","Noto Serif SC","Source Han Serif SC","Source Han Serif CN","SimSun",Georgia,serif;
+    --font-display:Georgia,"Songti SC","STSong","Noto Serif SC","Source Han Serif SC","Source Han Serif CN","SimSun",serif;
     --font-serif:Georgia,"Times New Roman","Songti SC","STSong","Noto Serif SC","SimSun",serif;
     --top:64px;--gutter:max(var(--sp-48),calc((100vw - 1200px) / 2))
   }
